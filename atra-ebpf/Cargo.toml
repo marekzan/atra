@@ -1,0 +1,14 @@
+[package]
+authors = ["Marek Markiewka <info@marma.dev>"]
+name = "atra-ebpf"
+version = "0.0.1"
+edition = "2024"
+publish = false
+
+[dependencies]
+aya-ebpf = "0.1.1"
+aya-log-ebpf = "0.1.0"
+
+[[bin]]
+name = "atra-ebpf"
+path = "src/main.rs"
